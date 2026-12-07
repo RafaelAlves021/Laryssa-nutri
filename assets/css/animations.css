@@ -1,0 +1,42 @@
+@keyframes panel-enter {
+  from {
+    opacity: 0.6;
+    transform: translateY(0.25rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.panel-enter {
+  animation: panel-enter 0.24s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .panel-enter {
+    animation: none;
+  }
+}
+@keyframes hero-enter {
+  from {
+    transform: translateY(0.65rem);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes arc-enter {
+  from {
+    clip-path: inset(4% 0 0 0 round 44% 44% 1rem 1rem);
+  }
+  to {
+    clip-path: inset(0 0 0 0 round 39% 39% 1rem 1rem);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy h1 {
+    animation: hero-enter 0.62s ease-out both;
+  }
+  .hero-ring {
+    animation: arc-enter 0.85s ease-out;
+  }
+}

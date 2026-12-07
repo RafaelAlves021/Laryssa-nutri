@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Após definir a URL pública, adicione a diretiva Sitemap com a URL absoluta.
+

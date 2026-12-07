@@ -1,0 +1,55 @@
+.page-hero {
+  padding-block: clamp(3.5rem, 8vw, 7rem);
+  background: var(--pale-sage);
+}
+.page-hero h1 {
+  margin: 0.6rem 0 1.1rem;
+  max-width: 56rem;
+  font-size: clamp(2.8rem, 6vw, 6rem);
+}
+.page-hero p {
+  max-width: 37rem;
+  font-size: 1.09rem;
+}
+.breadcrumb-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-bottom: 1rem;
+  color: var(--deep);
+  font-size: 0.89rem;
+}
+.page-prose {
+  max-width: 46rem;
+}
+.page-prose h2 {
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+.page-prose h3 {
+  margin-top: 1.55rem;
+}
+.page-prose li {
+  margin-bottom: 0.75rem;
+  color: var(--muted);
+}
+.page-card {
+  border-radius: var(--radius);
+  background: var(--beige);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+}
+.page-card > svg {
+  color: var(--deep);
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 1rem;
+  stroke-width: 1.3;
+}
+.page-bottom {
+  border-top: 1px solid var(--rule);
+}
+.page-bottom h2 {
+  font-size: clamp(1.8rem, 3.4vw, 3rem);
+}
+.page-bottom .actions {
+  gap: 0.6rem 1.25rem;
+}

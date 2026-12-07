@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Troque https://example.invalid/ pela URL pública completa, com a barra final. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.invalid/</loc></url>
+  <url><loc>https://example.invalid/materno-infantil.html</loc></url>
+  <url><loc>https://example.invalid/nutricao-infantil.html</loc></url>
+  <url><loc>https://example.invalid/emagrecimento.html</loc></url>
+  <url><loc>https://example.invalid/personal-diet.html</loc></url>
+  <url><loc>https://example.invalid/cardapio-familiar.html</loc></url>
+  <url><loc>https://example.invalid/palestras.html</loc></url>
+  <url><loc>https://example.invalid/ebook.html</loc></url>
+  <url><loc>https://example.invalid/privacidade.html</loc></url>
+</urlset>
+
